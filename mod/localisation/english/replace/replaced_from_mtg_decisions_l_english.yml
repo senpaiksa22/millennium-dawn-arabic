@@ -1,0 +1,4 @@
+﻿l_english:
+ congress_high_support_trigger_tt: "ﺀﺎﻀﻋﺃ ﻦﻣ ﻦﻋ ﻞﻘﻳ ﻻ [?USA.senators_support]) ﺎﻣ ﻢﻋﺩ ﺐﻠﻄﺘﻳ [?USA.representatives_support])\n(ﺎﻴﻟﺎﺣ: §Yﻼﺜﻤﻣ ﻭ261§! (ﺎﻴﻟﺎﺣ: §Yﺥﻮﻴﺸﻟﺍ ﺲﻠﺠﻣ [?USA.quorum_high]§!\n"
+ congress_low_support_trigger_tt: "ﺀﺎﻀﻋﺃ ﻦﻣ ﻦﻋ ﻞﻘﻳ ﻻ [?USA.senators_support]) ﺎﻣ ﻢﻋﺩ ﺐﻠﻄﺘﻳ [?USA.representatives_support])\n(ﻲﻟﺎﺤﻟﺍ: §Yﻦﻴﻠﺜﻤﻣ ﻭ174§! (ﻲﻟﺎﺤﻟﺍ: §Yﺥﻮﻴﺸﻟﺍ ﺲﻠﺠﻣ [?USA.quorum_low]§!\n"
+ congress_medium_support_trigger_tt: "ﺀﺎﻀﻋﺃ ﻦﻣ ﻦﻋ ﻞﻘﻳ ﻻ [?USA.senators_support]) ﺎﻣ ﻢﻋﺩ ﺐﻠﻄﺘﻳ [?USA.representatives_support])\n(ﻲﻟﺎﺤﻟﺍ: §Yﻦﻴﻠﺜﻤﻣ ﻭ218§! (ﻲﻟﺎﺤﻟﺍ: §Yﺥﻮﻴﺸﻟﺍ ﺲﻠﺠﻣ [?USA.quorum_medium]§!\n"

@@ -1,0 +1,4 @@
+﻿l_english:
+ not_initiated_border_incident_with_ROOT: "ﻊﻣ ﻱﺩﻭﺪﺣ ﺙﺩﺎﺣ ﺃﺪﺒﻳ ﻢﻟ [ROOT.GetName]"
+ at_least_one_division_in_state: "ﺔﻟﻭﺪﻟﺍ ﻲﻓ §H1§! ﻡﺎﺴﻘﻧﻻﺍ ﻞﻗﻷﺍ ﻰﻠﻋ"
+ not_initiated_border_incident_with_FROM: "ﻊﻣ ﻱﺩﻭﺪﺣ ﺙﺩﺎﺣ ﺃﺪﺒﻳ ﻢﻟ [FROM.GetName]"

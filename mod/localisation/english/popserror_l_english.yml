@@ -1,0 +1,19 @@
+﻿l_english:
+ POPS_invalid-email: "ﺢﻟﺎﺻ ﺮﻴﻏ ﻲﻧﻭﺮﺘﻜﻟﻹﺍ ﺪﻳﺮﺒﻟﺍ"
+ POPS_account-exists: "ﻞﻌﻔﻟﺎﺑ ﺩﻮﺟﻮﻣ ﻲﻧﻭﺮﺘﻜﻟﻹﺍ ﺪﻳﺮﺒﻟﺍ ﺍﺬﻬﺑ ﺏﺎﺴﺣ ﻙﺎﻨﻫ"
+ POPS_dynamodb-failure: "ﻝﺎﺼﺗﻻﺍ ﻞﺸﻓ"
+ POPS_ua: "ﻞﻫﺆﻣ ﺮﻴﻏ"
+ POPS_not-authorized: "ﻦﻴﻘﺑﺎﻄﺘﻣ ﺮﻴﻏ ﺎﻤﻬﺘﻠﺧﺩﺃ ﻦﻳﺬﻠﻟﺍ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛﻭ ﻲﻧﻭﺮﺘﻜﻟﻹﺍ ﺪﻳﺮﺒﻟﺍ"
+ # These should "never"
+ POPS_bad-password-length: "ﺍﺪﺟ ﺓﺮﻴﺼﻗ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ"
+ POPS_missing-required-account-details-keys: "ﺔﺑﻮﻠﻄﻤﻟﺍ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﺪﻘﺘﻔﺗ ﺖﻧﺃ"
+ POPS_invalid-country-code: "ﺢﻟﺎﺻ ﺮﻴﻏ ﺪﻠﺒﻟﺍ ﺰﻣﺭ"
+ POPS_invalid-language-code: "ﺢﻟﺎﺻ ﺮﻴﻏ ﺔﻐﻠﻟﺍ ﺰﻣﺭ"
+ POPS_invalid-ISO-8601-format: "ﺢﻟﺎﺻ ﺮﻴﻏ ﺦﻳﺭﺎﺘﻟﺍ ﻖﻴﺴﻨﺗ"
+ # These should also not happen, but are not related to validating our form 
+ POPS_parse-failure: "(ﻞﻴﻠﺤﺗ) ﻞﻴﻤﻌﻟﺍ ﻞﺸﻓ"
+ POPS_unsupported-account-details-keys: "ﺔﻣﻮﻋﺪﻣ) ﺮﻴﻏ (ﺢﻴﺗﺎﻔﻣ ﻞﻴﻤﻌﻟﺍ ﻞﺸﻓ"
+ POPS_invalid-script-code: "ﺢﻟﺎﺻ) ﺮﻴﻏ ﻲﺼﻧ (ﺞﻣﺎﻧﺮﺑ ﻞﻴﻤﻌﻟﺍ ﻞﺸﻓ"
+ #These can happen sometimes, when connection failed or some other error occured 
+ POPS_NO_MESSAGE: "ﻊﻗﻮﺘﻣ ﺮﻴﻏ ﺄﻄﺧ ﺙﺪﺣ"
+ POPS_UNEXPECTED_ERROR: "ﻊﻗﻮﺘﻣ. ﺮﻴﻏ ﺄﻄﺧ ﺙﺪﺣ"

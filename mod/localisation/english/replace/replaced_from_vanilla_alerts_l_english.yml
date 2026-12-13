@@ -1,0 +1,7 @@
+﻿l_english:
+ alert_volunteer_transfer_instant: "§Hﺭﻮﺒﻌﻟﺍ ﺀﺎﻨﺛﺃ ﻞﺧﺪﺘﻟﺍ ﺓﻮﻗ§!"
+ alert_lack_of_power_instant: "§Hﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻗﺎﻃ§!"
+ alert_lack_of_power_delayed_header: "ﻍﻼﺑﺇ ﻰﺟﺮﻴﻓ ،ﺮﻬﻈﻳ ﺔﻗﺎﻄﻟﺍ ﻉﺎﻄﻘﻧﺍ ﻝﺪﻌﻣ ﺖﻳﺃﺭ ﺔﺒﻌﻠﻟﺍ.\nﻪﺑ. ﺮﻳﻮﻄﺘﻟﺍ ﻖﻳﺮﻓ MD Dev:\n\nﺎﻨﻨﻜﻤﻳ ﻻ ﻪﻴﺒﻨﺘﻟﺍ. ﺍﺬﻫ ﻞﻫﺎﺠﺗ ﻰﺟﺮﻳ ﻖﻳﺮﻓ ﻦﻣ ﺔﻈﺣﻼﻣ\nﺍﺫﺇ ﻦﻣ ﻪﺘﻟﺍﺯﺇ"
+ alert_lack_of_power_delayed_civ: "$VALUE|H$ £civ_factory_output ﻞﻴﻠﻘﺗ ﻢﺘﻳﻭ ﻞﻗﺃ ﻲﻧﺪﻣ ﻊﻨﺼﻣ ﻞﻛ ﺮﻓﻮﻳ $PERCENTAGE|.0R%$\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻨﺒﻟﺍ £civ_factory ﺔﻋﺮﺳ ﻝﺪﻌﻣ"
+ alert_lack_of_power_delayed_mil: "$VALUE|H$ £production_cost ﻞﻴﻠﻘﺗ ﻢﺘﻳﻭ ﻞﻗﺃ ﻱﺮﻜﺴﻋ ﻊﻨﺼﻣ ﻞﻛ ﺮﻓﻮﻳ $PERCENTAGE|.0R%$\nﺭﺍﺪﻘﻤﺑ ﻊﻨﺼﻤﻟﺍ £mil_factory ﺕﺎﺟﺮﺨﻣ ﻝﺪﻌﻣ"
+ alert_lack_of_power_delayed_nav: "£navprod_cost ﻝﺪﻌﻣ ﻞﻴﻠﻘﺗ ﻢﺘﻳﻭ ﻞﻗﺃ ﻞﻛ Dockyard ﺮﻓﻮﺗ $PERCENTAGE|.0R%$\nﺭﺍﺪﻘﻤﺑ ﺝﺍﺮﺧﺇ £nav_dockyard_texticon Naval Dockyard $VALUE|H$"

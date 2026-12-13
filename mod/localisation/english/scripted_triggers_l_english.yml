@@ -1,0 +1,11 @@
+﻿l_english:
+ is_controlled_by_ROOT_or_ally: "ﻢﻬﺋﺎﻔﻠﺣ. ﺪﺣﺃ §H[ROOT.GetName]§! ﻭﺃ ﺎﻬﻴﻠﻋ ﺮﻄﻴﺴﺗ"
+ is_not_controlled_by_ROOT_or_ally: "ﻢﻬﺋﺎﻔﻠﺣ. §Yﺲﻴﻟ§! ﺪﺣﺃ ﻭﺃ §H[Root.GetNameDef]§! ﺎﻬﻴﻠﻋ ﺮﻄﻴﺴﺗ ﻮﻫ"
+ is_league_of_nations_member_tt: "ﻢﻣﻷﺍ ﺔﺒﺼﻋ ﻲﻓ ﻮﻀﻋ ﺔﻟﻭﺩ ﻲﻫ"
+ has_war_with_non_exiled_country_tt: "ﻦﻴﻴﻔﻨﻤﻟﺍ ﺮﻴﻏ ﺔﻟﻭﺩ ﻊﻣ ﺏﺮﺣ ﺔﻟﺎﺣ ﻲﻓ"
+ state_is_fully_controlled_by_ROOT_or_subject_tt: "§Yﻞﻣﺎﻜﻟﺎﺑ [ROOT.GetFlag][ROOT.GetNameDef]§!§Y ﻪﻴﻓ ﻢﻜﺤﺘﻟﺍ [ROOT.GetAdjective]§! ﻢﺘﻳ\n§Yﻉﻮﺿﻮﻣ ﻱﺃ ﻭﺃ ﺔﻄﺳﺍﻮﺑ§!"
+ state_is_fully_controlled_by_ROOT_or_subject_tt_NOT: "ﺲﻴﻟ: $state_is_fully_controlled_by_ROOT_or_subject_tt$"
+ is_at_peace_exiled_countries_excluded_tt: "ﺔﻴﻔﻨﻤﻟﺍ) ﻝﻭﺪﻟﺍ ﻊﻣ ﺏﺮﺤﻟﺍ (ﺀﺎﻨﺜﺘﺳﺎﺑ ﻡﻼﺳ ﺔﻟﺎﺣ ﻲﻓ"
+ is_alpine_TT: "ﺐﻟﻷﺍ ﻝﺎﺒﺟ ﺔﻳﻻﻭ ﻲﻫ"
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt: "§Yﻭﺃ ﺔﻄﺳﺍﻮﺑ [ROOT.GetAdjective]§! ﻞﻣﺎﻜﻟﺎﺑ ﻪﻴﻓ ﻢﻜﺤﺘﻟﺍ ﻢﺘﻳ\n§Yﻞﻴﺼﻓ ﻮﻀﻋ§! ﻭﺃ §Yﻉﻮﺿﻮﻣ ﻱﺃ [ROOT.GetFlag][ROOT.GetNameDef]§!§Y§!"
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt_NOT: "ﺲﻴﻟ: $state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt$"

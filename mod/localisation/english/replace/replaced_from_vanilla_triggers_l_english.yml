@@ -1,0 +1,13 @@
+﻿l_english:
+ TRIGGER_HAS_VOLUNTEERS_MORE_THAN: "ﻦﻣ $VALUE|H$ ﺮﺜﻛﺃ ﻭﺃ ﻞﺧﺪﺘﻟﺍ ﻯﻮﻗ ﻪﻳﺪﻟ $COUNTRY2|H$"
+ TRIGGER_HAS_VOLUNTEERS_LESS_THAN: "ﻦﻣ ﻞﺧﺪﺘﻟﺍ ﻯﻮﻗ $VALUE|H$ ﻦﻣ ﻦﻣ ﻞﻗﺃ ﻪﻳﺪﻟ $COUNTRY2|H$"
+ TRIGGER_HAS_NOT_MILITARY_ACCESS_TO: "ﻲﻓ ﺔﻳﺮﻜﺴﻋ ﺪﻋﺍﻮﻗ ﺪﺟﻮﺗ ﻻ $COUNTRY|H$"
+ TRIGGER_HAS_MILITARY_ACCESS_TO: "ﻲﻓ ﺔﻳﺮﻜﺴﻋ ﺪﻋﺍﻮﻗ ﺎﻬﻟ $COUNTRY|H$"
+ TRIGGER_GIVES_NOT_MILITARY_ACCESS_TO: "ـﻟ ﺔﻳﺮﻜﺴﻋ ﺪﻋﺍﻮﻗ ﻒﻴﻀﺘﺴﺗ ﻻ $COUNTRY|H$"
+ TRIGGER_GIVES_MILITARY_ACCESS_TO: "ـﻟ ﺔﻳﺮﻜﺴﻋ ﺪﻋﺍﻮﻗ ﻒﻴﻀﺘﺴﺗ $COUNTRY|H$"
+ TRIGGER_IS_IRONMAN: "ﻱﺪﻳﺪﺤﻟﺍ. ﻞﺟﺮﻟﺍ ﻊﺿﻭ ﻲﻓ ﺖﺴﻴﻟ ﺔﺒﻌﻠﻟﺍ"
+ TRIGGER_IS_NOT_IRONMAN: "ﻱﺪﻳﺪﺤﻟﺍ. ﻞﺟﺮﻟﺍ ﻊﺿﻭ ﻲﻓ ﺔﺒﻌﻠﻟﺍ"
+ controls_or_subject_of_tt: "§Yﻉﻮﺿﻮﻤﻟﺍ§!\n ﻭﺃ ﺔﻄﺳﺍﻮﺑ ﻪﻴﻓ §Y[ROOT.GetFlag] [ROOT.GetNameDef]§! ﻢﻜﺤﺘﻟﺍ ﻢﺘﻳ"
+ owns_or_subject_of_tt: "§Yﻉﻮﺿﻮﻤﻟﺍ§!\n ﻭﺃ §Y[ROOT.GetFlag] [ROOT.GetNameDef]§! ـﻟ ﺔﻛﻮﻠﻤﻣ"
+ owns_or_subject_of_tt_NOT: "§Yﻉﻮﺿﻮﻤﻟﺍ§!\n ﻭﺃ ـﻟ §Y[ROOT.GetFlag] [ROOT.GetNameDef]§! ﺔﻛﻮﻠﻤﻣ ﺖﺴﻴﻟ"
+ TRIGGER_HAS_POLITICAL_POWER_MORE_THAN: "ﻦﻣ ﺮﺒﻛﺃ ﺔﻴﺳﺎﻴﺳ ﺓﻮﻗ $NUMBER|H$"

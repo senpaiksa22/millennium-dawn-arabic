@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large compiled font atlases & release archives (distributed via GitHub Releases & Steam Workshop)
+mod/gfx/
+*.zip
+*.dds
+*.tga
+
+# Generated diff artifacts
+tools/md_new_keys_to_translate.json
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

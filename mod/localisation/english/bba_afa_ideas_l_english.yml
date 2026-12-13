@@ -1,0 +1,18 @@
+﻿l_english:
+  
+ bba_AFA_skilled_desert_warriors: "ﺀﺍﺮﺤﺼﻟﺍ ﺏﺮﺣ ﻲﻓ ﺓﺮﻬﻤﻟﺍ ﻥﻮﺑﺭﺎﺤﻤﻟﺍ"
+ bba_AFA_skilled_desert_warriors_desc: "ﻢﻬﺗﺭﺎﻬﻤﺑ ﺎﻤﺋﺍﺩ ﻦﻴﻓﻭﺮﻌﻣ ﺭﺎﻔﻋ ﻮﺑﺭﺎﺤﻣ ﻥﺎﻛ\nﺍﺬﻫ ﻞﻀﻔﺑﻭ ،ﺀﺍﺮﺤﺼﻟﺍ ﻲﻓ ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺔﺳﺮﺸﻟﺍ\nﺎﺳﻭﺃ ﺖﻨﻜﻤﺗ ،ﻞﻴﻛﺎﻧﺍﺩ ﺀﺍﺮﺤﺼﻟ ﺔﻴﺳﺎﻘﻟﺍ ﺲﻳﺭﺎﻀﺘﻟﺍﻭ\nﺓﺮﺘﻔﻟ ﺔﻴﺑﻮﻴﺛﻹﺍ ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﻰﻟﺇ ﺎﻬﻤﺿ ﺐﻨﺠﺗ ﻦﻣ\nﺔﻠﻳﻮﻃ."
+ HOA_state_bank_idea: "ﺔﻟﻭﺪﻟﺍ ﻚﻨﺑ [ROOT.GetNameDef]"
+ HOA_state_funded_projects_idea: "ﺔﻟﻭﺪﻟﺍ ﻦﻣ ﺔﻟﻮﻤﻤﻟﺍ ﻊﻳﺭﺎﺸﻤﻟﺍ"
+ HOA_improved_irregulars_idea: "ﺔﻴﻣﺎﻈﻨﻟﺍ ﺮﻴﻏ ﺕﺎﻜﻴﺘﻜﺘﻟﺍ ﻦﻴﺴﺤﺗ"
+ HOA_every_man_a_warrior_idea: "ﺏﺭﺎﺤﻣ ﻞﺟﺭ ﻞﻛ"
+ HOA_our_finest_idea: "ﺎﻨﻳﺪﻟ ﺎﻣ ﻞﻀﻓﺃ"
+ HOA_our_strength_idea: "ﺹﺎﺨﺷﻷﺍ ﻯﺪﻟ ﺓﻮﻘﻟﺍ ﻁﺎﻘﻧ [ROOT.GetAdjective]"
+ HOA_education_idea: "ﻢﻴﻠﻌﺘﻟﺍ ﻦﻴﺴﺤﺗ"
+ HOA_volunteers_idea: "ﻦﻴﻋﻮﻄﺘﻤﻟﺍ ﺓﻮﻗ [ROOT.GetAdjective]"
+ HOA_jagged_alliance_idea: "ﺕﺎﻔﻟﺎﺤﺘﻟﺍ ﻲﻓ ﺔﻣﻼﺴﻟﺍ"
+ HOA_rallying_the_people_idea: "ﺱﺎﻨﻟﺍ ﺪﺸﺣ"
+ HOA_rightfully_ours_idea: "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺓﺩﺎﻌﺘﺳﺍ"
+  
+  
+  

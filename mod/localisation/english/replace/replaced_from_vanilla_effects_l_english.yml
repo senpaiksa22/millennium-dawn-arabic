@@ -1,0 +1,9 @@
+﻿l_english:
+ EFFECT_REMOVE_FM_LEADER: "$NAME|H$ ﻝﺍﺮﻨﺟ.\n ﺔﺒﺗﺮﺑ ﺪﻌﻳ ﻢﻟ"
+ EFFECT_REMOVE_CC_LEADER: "$NAME|H$ ﻝﻭﺃ.\n ﻡﺯﻼﻣ ﺔﺒﺗﺭ ﻦﻋ ﻒﻗﻮﺘﻳ"
+ EFFECT_CREATE_FM_LEADER: "$NAME|H$ ﻻﺍﺮﻨﺟ.\n ﺢﺒﺼﻳ"
+ EFFECT_CREATE_CC_LEADER: "$NAME|H$ ﻖﻳﺮﻓ.\n ﺔﺒﺗﺮﺑ ﺢﺒﺼﻳ"
+ EFFECT_GIVE_MILITARY_ACCESS: "ﺔﻳﺮﻜﺴﻌﻟﺍ. $COUNTRY|Y$ ﺪﻋﺍﻮﻘﻟﺍ ﺀﺎﺸﻧﺈﺑ ﻥﺫﻹﺍ ﻲﻄﻌﻳ"
+ EFFECT_SET_FUEL: "ﻰﻠﻋ ﺩﻮﻗﻮﻟﺍ ﻂﺒﻀﻳ $VAL|0Y$."
+ POLITICS_ADD_FUEL: "ﺩﻮﻗﻮﻟﺍ: $VAL|=+0$."
+ EFFECT_SET_FUEL_RATIO: "£fuel_texticon  ﻰﻠﻋ ﺩﻮﻗﻮﻟﺍ ﺔﺒﺴﻧ ﻂﺒﺿﺍ $VAL|%.0H$."

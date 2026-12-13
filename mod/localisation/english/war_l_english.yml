@@ -1,0 +1,12 @@
+﻿l_english:
+ ST: "ﻉﺭﺎﺷ"
+ ND: "ﻲﻧﺎﺜﻟﺍ ﺭﺎﺼﺘﺧﺍ"
+ RD: "ﺎﺜﻟﺎﺛ"
+ TH: "ﺫ"
+ WAR_NAME: "$ORDER$$FIRST$-$SECOND$ ﺏﺮﺤﻟﺍ"
+ CIVIL_WAR_NAME: "$ORDER$$SECOND$ ﺔﻴﻠﻫﻷﺍ ﺏﺮﺤﻟﺍ"
+ WAR_TAKE_CORE_NAME: "$ORDER$$FIRST$ ﺡﻼﺼﺘﺳﺍ $STATE$"
+ WAR_TAKE_CLAIM_NAME: "$ORDER$$FIRST$ ـﻟ ﻥﺍﻭﺪﻌﻟﺍ $STATE$"
+ WAR_NAME_ITA_ETH: "ﺎﻴﺑﻮﻴﺛﺇ ﻰﻠﻋ ﺔﻴﻟﺎﻄﻳﻹﺍ ﺏﺮﺤﻟﺍ"
+ INDEPENDENCE_WAR_NAME: "$ORDER$$FIRST$ ﻝﻼﻘﺘﺳﻻﺍ ﺏﺮﺣ"
+ create_puppet_wargoal_usa: "ﺔﻄﺳﺍﻮﺑ ﻲﺑﺮﺣ ﻑﺪﻫ ﻖﻴﻘﺤﺗ ﻢﺗ §H(ﺰﻴﻛﺮﺘﻟﺍ) ﺔﻴﻣﺪﻟﺍ§! §Y[ROOT.GetNameDef]§!"

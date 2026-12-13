@@ -1,0 +1,7 @@
+﻿l_english:
+ is_controlled_by_ROOT_or_ally: "ﻢﻬﺋﺎﻔﻠﺣ. ﺪﺣﺃ §H[ROOT.GetName]§! ﻭﺃ ﺎﻬﻴﻠﻋ ﺮﻄﻴﺴﺗ"
+ is_controlled_by_ROOT_or_ally_NOT: "ﺎﻨﻟ ﻒﻴﻠﺣ ﻞﺒﻗ ﻦﻣ ﻭﺃ ﺎﻨﻠﺒﻗ ﻦﻣ ﺎﻬﻴﻓ ﻢﻜﺤﺘﻟﺍ ﻢﺘﻳ ﻻ"
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt: "§Yﻭﺃ ﺔﻄﺳﺍﻮﺑ [ROOT.GetAdjective]§! ﻞﻣﺎﻜﻟﺎﺑ ﻪﻴﻓ ﻢﻜﺤﺘﻟﺍ ﻢﺘﻳ\n§Yﻞﻴﺼﻓ ﻮﻀﻋ§! ﻭﺃ §Yﻉﻮﺿﻮﻣ ﻱﺃ [ROOT.GetFlag][ROOT.GetNameDef]§!§Y§!"
+ has_war_with_non_exiled_country_tt: "ﻦﻴﻴﻔﻨﻤﻟﺍ ﺮﻴﻏ ﺔﻟﻭﺩ ﻊﻣ ﺏﺮﺣ ﺔﻟﺎﺣ ﻲﻓ"
+ state_is_fully_controlled_by_ROOT_or_subject_tt: "§Yﻞﻣﺎﻜﻟﺎﺑ [ROOT.GetFlag][ROOT.GetNameDef]§!§Y ﻪﻴﻓ ﻢﻜﺤﺘﻟﺍ [ROOT.GetAdjective]§! ﻢﺘﻳ\n§Yﻉﻮﺿﻮﻣ ﻱﺃ ﻭﺃ ﺔﻄﺳﺍﻮﺑ§!"
+ is_at_peace_exiled_countries_excluded_tt: "ﺔﻴﻔﻨﻤﻟﺍ) ﻝﻭﺪﻟﺍ ﻊﻣ ﺏﺮﺤﻟﺍ (ﺀﺎﻨﺜﺘﺳﺎﺑ ﻡﻼﺳ ﺔﻟﺎﺣ ﻲﻓ"

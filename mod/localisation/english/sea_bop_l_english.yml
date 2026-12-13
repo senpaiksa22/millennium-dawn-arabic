@@ -1,0 +1,43 @@
+﻿l_english:
+  
+  
+  ####### JAPAN ####### 
+ JAP_military_power_balance: "ﺕﺎﻣﺪﺨﻟﺍ ﻦﻴﺑ ﺲﻓﺎﻨﺘﻟﺍ"
+ JAP_imperial_army_side: "ﻱﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺶﻴﺠﻟﺍ"
+ JAP_imperial_navy_side: "ﺔﻳﺭﻮﻃﺍﺮﺒﻣﻹﺍ ﺔﻳﺮﺤﺒﻟﺍ"
+  
+ JAP_balance_range: "ﻥﺯﺍﻮﺘﻟﺍ"
+ JAP_imperial_army_low_control_range: "ﺶﻴﺠﻟﺍ ﺫﻮﻔﻧ ﺪﻳﺍﺰﺗ"
+ JAP_imperial_army_medium_control_range: "ﻱﻮﻘﻟﺍ ﺶﻴﺠﻟﺍ ﺫﻮﻔﻧ"
+ JAP_imperial_army_high_control_range: "ﻦﻤﻴﻬﻤﻟﺍ ﺶﻴﺠﻟﺍ ﺫﻮﻔﻧ"
+ JAP_imperial_army_total_control_range: "ﺶﻴﺠﻟﺍ ﻰﻠﻋ ﺔﻠﻣﺎﻜﻟﺍ ﺓﺮﻄﻴﺴﻟﺍ"
+ JAP_imperial_navy_low_control_range: "ﻱﺮﺤﺒﻟﺍ ﺫﻮﻔﻨﻟﺍ ﺪﻳﺍﺰﺗ"
+ JAP_imperial_navy_medium_control_range: "ﻱﻮﻗ ﻱﺮﺤﺑ ﺫﻮﻔﻧ"
+ JAP_imperial_navy_high_control_range: "ﻦﻤﻴﻬﻤﻟﺍ ﻱﺮﺤﺒﻟﺍ ﺮﻴﺛﺄﺘﻟﺍ"
+ JAP_imperial_navy_total_control_range: "ﺔﻠﻣﺎﻜﻟﺍ ﺔﻳﺮﺤﺒﻟﺍ ﺓﺮﻄﻴﺴﻟﺍ"
+  
+  
+  ####### PEOPLE'S REPUBLIC OF CHINA ######## 
+  
+ PRC_communist_power_struggle: "ﺔﻳﺰﻛﺮﻤﻟﺍ ﺔﻨﺠﻠﻟﺍ ﻲﻓ ﺔﻄﻠﺴﻟﺍ ﺕﺎﻋﺍﺮﺻ"
+ PRC_bop_left_side: "ﻎﻧﻮﺗ ﻲﺴﺗ ﻭﺎﻣ"
+ PRC_bop_right_side: "28½ ﺔﻔﺷﻼﺒﻟﺍ"
+ PRC_bop_right_side_guotao: "ﻭﺎﺗﻮﺟ ﻎﻧﺎﺸﺗ"
+  
+  
+ PRC_unstable_cooperation: "ﺮﻘﺘﺴﻣ ﺮﻴﻏ ﻥﻭﺎﻌﺗ"
+ PRC_slight_mao_support_range: "ﻭﺎﻤﻟ ﻒﻴﻔﻃ ﻢﻋﺩ"
+ PRC_noteable_mao_support_range: "ﻭﺎﻤﻟ ﻅﻮﺤﻠﻣ ﻢﻋﺩ"
+ PRC_strong_mao_support_range: "ﻭﺎﻤﻟ ﻱﻮﻗ ﻢﻋﺩ"
+ PRC_total_mao_support_range: "ﻭﺎﻤﻟ ﻞﻣﺎﻜﻟﺍ ﻢﻋﺪﻟﺍ"
+ PRC_slight_28_support_range: "ﺔﻔﺷﻼﺒﻟﺍ ﻦﻣ ﻒﻴﻔﻃ 28½ ﻢﻋﺩ"
+ PRC_noteable_28_support_range: "ﺔﻔﺷﻼﺒﻟﺍ ﻦﻣ ﻅﻮﺤﻠﻣ 28½ ﻢﻋﺩ"
+ PRC_strong_28_support_range: "ﺔﻔﺷﻼﺒﻟﺍ ﻦﻣ ﻱﻮﻗ 28½ ﻢﻋﺩ"
+ PRC_total_28_support_range: "ﺔﻔﺷﻼﺒﻠﻟ ﻞﻣﺎﻜﻟﺍ ﻢﻋﺪﻟﺍ 28½"
+  
+ PRC_slight_guotao_support_range: "ﻦﻣ ﻒﻴﻔﻃ ﻢﻋﺩ Guotao"
+ PRC_noteable_guotao_support_range: "ﻦﻣ ﻅﻮﺤﻠﻣ ﻢﻋﺩ Guotao"
+ PRC_strong_guotao_support_range: "ﻦﻣ ﻱﻮﻗ ﻢﻋﺩ Guotao"
+ PRC_total_guotao_support_range: "ﻦﻣ ﻞﻣﺎﻜﻟﺍ ﻢﻋﺪﻟﺍ Guotao"
+  
+  

@@ -1,0 +1,4 @@
+﻿l_english:
+ recruit_in_state_to_pool_tt: "ﻥﺎﻛ ﺍﺫﺇ ﺪﻴﻨﺠﺘﻠﻟ ﺎﺣﺎﺘﻣ ﺢﺒﺼﻳ ﻦﻣ ﻲﻠﺤﻣ ﻞﻴﻛﻭ §Y[From.Owner.GetNameDef]§!.\nﻑﺎﺸﺘﻛﺍ ﺐﻌﺼﻟﺍ ﻦﻣ ﻥﻮﻜﻴﺳ ﺔﺣﻮﺘﻔﻣ. §Yﻞﻴﻐﺸﺗ ﺔﺤﺘﻓ§! ﺎﻨﻳﺪﻟ\nﻲﻓ ﻞﻤﻌﻟﺍﻭ ﻞﻠﺴﺘﻟﺍ §Y[From.Owner.GetNameDef]§! ﺪﻨﻋ ﻞﻣﺎﻌﻟﺍ ﺍﺬﻫ"
+ recruit_in_state_tt: "ﺐﻌﺼﻟﺍ ﻦﻣ ﻥﻮﻜﻴﺳ ﻦﻣ ﻲﻠﺤﻣ ﻞﻴﻛﻭ ﻰﻠﻋ ﻞﺼﺤﻧ ﻑﻮﺳ §Y[From.Owner.GetNameDef]§!.\nﻲﻓ ﻞﻤﻌﻟﺍﻭ ﻞﻠﺴﺘﻟﺍ ﺪﻨﻋ ﻞﻣﺎﻌﻟﺍ ﺍﺬﻫ §Y[From.Owner.GetNameDef]§!. ﻑﺎﺸﺘﻛﺍ"
+ compliance_80_effect_tooltip: "ﻲﻓ ﻥﻭﺎﻌﺗ ﺔﻣﻮﻜﺣ ﺀﺎﺸﻧﺈﺑ ﻢﻗ [?country_to_initiate.GetName]"
