@@ -1,113 +1,104 @@
-# 🌍 Millennium Dawn Arabic Plus | تعريب العصر الحديث الكامل
+# 🌍 تعريب العصر الحديث الكامل | Millennium Dawn Arabic Plus
 
-> **Complete 100% Arabic Localization & Clausewitz BiDi Engineering Pipeline for *Hearts of Iron IV: Millennium Dawn* — Multiplayer Checksum Safe.**
+> **التعريب الشامل بنسبة 100% وأدوات هندسة التعريب العربي لمود *Millennium Dawn* في لعبة *Hearts of Iron IV* — متوافق 100% مع اللعب الجماعي (Checksum Safe).**
 
 <p align="center">
-  <a href="README.ar.md"><b>🇸🇦 اقرأ التوثيق الكامل بالعربية (Arabic README)</b></a>
+  <a href="README.en.md"><b>🇬🇧 Read Documentation in English (README.en.md)</b></a>
 </p>
 
-[![Steam Workshop](https://img.shields.io/badge/Steam_Workshop-Subscribe_Now-1b2838?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655)
-[![Version](https://img.shields.io/badge/Version-v1.19.2-10b981?style=for-the-badge)](../../releases/latest)
+[![Steam Workshop](https://img.shields.io/badge/Steam_Workshop-اشترك_في_الوركشوب-1b2838?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655)
+[![Version](https://img.shields.io/badge/الإصدار-v1.19.2-10b981?style=for-the-badge)](../../releases/latest)
 [![HOI4 Compatibility](https://img.shields.io/badge/HOI4-1.19.*-2563eb?style=for-the-badge)](#)
 [![Millennium Dawn](https://img.shields.io/badge/Millennium_Dawn-v2.0.3-f59e0b?style=for-the-badge)](#)
-[![Checksum Safe](https://img.shields.io/badge/Multiplayer-Checksum_Safe_100%25-16a34a?style=for-the-badge)](#)
+[![Checksum Safe](https://img.shields.io/badge/الأونلاين-Checksum_Safe_100%25-16a34a?style=for-the-badge)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 ---
 
-## 📊 Project Scale & Highlights
+## 📊 إحصائيات ومميزات المشروع (`v1.19.2`)
 
-Paradox's **Clausewitz Engine** does not natively support Arabic glyph shaping or Right-to-Left (RTL) paragraph wrapping. **Millennium Dawn Arabic Plus** combines a **100% translated localization corpus** with a custom **Python BiDi, glyph-shaping, smart line-wrapping, and QA auditing pipeline**:
+لأن محرك **Clausewitz** في ألعاب بارادوكس لا يدعم تشكيل الحروف العربية أو اتجاه القراءة من اليمين لليسار بشكل أصلي، يجمع **تعريب العصر الحديث الكامل** بين **ترجمة شاملة بنسبة 100%** وبين **أدوات Python هندسية مخصصة** للتشكيل وعكس الأسطر والفحص الآلي:
 
-| Metric | Value |
+| المعيار | التفاصيل |
 | :--- | :--- |
-| **Steam Workshop Page** | [steamcommunity.com/sharedfiles/filedetails/?id=3818475655](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655) |
-| **Total Translated Lines** | **370,600+** lines across **475** localization YAML files |
-| **Unique Localization Keys** | **342,864** total keys (**317,228** Arabic keys — 100% coverage for Millennium Dawn `v2.0.3` + HOI4 `1.19.*`) |
-| **Smart Line-Wrapping** | **67,000+** multi-line descriptions pre-wrapped top-to-bottom (fixes Clausewitz bottom-to-top RTL reading bug) |
-| **Color & Variable Integrity** | **8,981** leaked `§` color spans fixed & balanced; dynamic `$VAR$`, `[Scope.GetName]`, and `£icon` tokens preserved |
-| **Multiplayer Checksum** | **100% Safe** (modifies `localisation/`, `interface/`, and `gfx/` only — zero gameplay/history/script overrides) |
+| **صفحة Steam Workshop الرسمية** | [steamcommunity.com/sharedfiles/filedetails/?id=3818475655](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655) |
+| **إجمالي مفاتيح وأسطر التعريب** | **342,864** مفتاحاً فريداً (**317,228** مفتاحاً معرّباً، وأكثر من **370,600** سطر) عبر **475 ملفاً** |
+| **التوافق** | **HOI4 `1.19.*`** + **Millennium Dawn `v2.0.3`** بنسبة تغطية **100%** بدون نصوص ناقصة |
+| **حل انقلاب الأسطر (Smart Line-Wrapping)** | إعادة تغليف وترتيب أكثر من **67,000** وصف وتلميح (التركيزات، الأحداث، القرارات، الاقتصاد، الطاقة) لتُقرأ من الأعلى للأسفل بشكل سليم |
+| **سلامة الألوان والمتغيرات** | إصلاح وإغلاق **8,981** وسم لون (`§`) منعاً لتسريب الألوان، ومزامنة متغيرات `$VAR$` و `[Scope.GetName]` و `£icon` |
+| **اللعب الجماعي (Checksum Safe)** | **آمن 100%** — يعدّل مجلدات `localisation/` و `interface/` و `gfx/` فقط دون المساس بملفات اللعب أو التاريخ |
 
 ---
 
-## 🚀 Installation (For Players)
+## 🚀 طريقة التثبيت للاعبين
 
-### Option 1: Steam Workshop *(Recommended — Auto-Updates)*
-1. Subscribe on Steam Workshop: **[Millennium Dawn Arabic Plus (ID: 3818475655)](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655)**
-2. Open **Paradox Launcher** and add both mods to your Playset:
+### الطريقة 1: عبر Steam Workshop *(الأسهل — تحديثات تلقائية)*
+1. افتح صفحة المود واشترك فيها: **[Millennium Dawn Arabic Plus (ID: 3818475655)](https://steamcommunity.com/sharedfiles/filedetails/?id=3818475655)**
+2. افتح **Paradox Launcher** وفعّل المودين معاً في نفس الـ Playset:
    - `Millennium Dawn: A Modern Day Mod`
    - `Millennium Dawn Arabic Plus | تعريب العصر الحديث الكامل`
-3. Launch *Hearts of Iron IV* and enjoy full Arabic localization!
+3. شغّل اللعبة واستمتع بالتعريب الكامل!
 
-### Option 2: Manual Download *(Non-Steam / Offline via GitHub Releases)*
-> **Note:** Compiled bitmap Arabic font atlases (`gfx/fonts/*.dds`, ~328 MB raw) are excluded from Git history to keep the repository lightweight and fast to clone, and are bundled inside the ready-to-play release archive.
+### الطريقة 2: التثبيت اليدوي *(خارج ستيم عبر GitHub Releases)*
+> **ملاحظة:** ملفات الخطوط النقطية (`gfx/fonts/*.dds` بحجم ~328 MB خام) مستبعدة من سجل Git للحفاظ على سرعة وخفة المستودع، ومرفقة بالكامل داخل الحزمة الجاهزة في صفحة Releases.
 
-1. Download **`Millennium_Dawn_Arabic_Plus_by_senpaiksa22.zip`** from the **[GitHub Releases](../../releases/latest)** tab.
-2. Extract the archive — you will get `md_arabic_plus/` and `md_arabic_plus.mod`.
-3. Copy both into your HOI4 mod folder:
+1. حمّل ملف **`Millennium_Dawn_Arabic_Plus_by_senpaiksa22.zip`** من تبويب **[Releases](../../releases/latest)**.
+2. فك الضغط لتحصل على مجلد `md_arabic_plus` وملف `md_arabic_plus.mod`.
+3. انسخهما معاً إلى مسار مودات اللعبة في جهازك:
    ```text
    Documents\Paradox Interactive\Hearts of Iron IV\mod\
    ```
-4. Enable both `Millennium Dawn` and `Millennium Dawn Arabic Plus` in Paradox Launcher.
+4. فعّل المود بجانب المود الأصلي من لانشر اللعبة واستمتع!
 
 ---
 
-## 🛠️ Open-Source Localization & QA Tools (`tools/`)
+## 🛠️ أدوات بايثون مفتوحة المصدر (`tools/`)
 
-This repository ships the Python engineering tools used to maintain, audit, and update the localization across major *Millennium Dawn* releases:
+يضم المستودع أدوات التعريب والفحص الآلي المستخدمة في صيانة وتحديث المود مع كل إصدار جديد من *Millennium Dawn*:
 
-### 1. Quality Audit, Checksum Safety & Upstream Diff Checker (`tools/check_md_update.py`)
-Validates all 475 YAML files for UTF-8 BOM compliance, YAML syntax, broken `$VAR$` or `[Tag]` line breaks, reversed `$FMT|VAR$` tokens, leaked `§` color tags, and `.gui`/`.gfx` BOM safety — and can diff against an upstream Millennium Dawn update to export any newly added keys to JSON.
+- **[`tools/check_md_update.py`](tools/check_md_update.py):** فحص شامل لجميع ملفات الـ 475 (سلامة UTF-8 BOM، الـ Syntax، توازن الأقواس، سلامة الشكيم، ومقارنة التحديثات الجديدة من مود Millennium Dawn الأصلي وتصدير المفاتيح الجديدة إلى JSON).
+- **[`tools/arabic_tool.py`](tools/arabic_tool.py):** محرك تشكيل الحروف العربية (Presentation Forms-B) وعكسها لمحرك Clausewitz مع الحفاظ على المتغيرات والألوان وتغليف الفقرات الطويلة من الأعلى إلى الأسفل.
 
 ```bash
-# Run full technical health & checksum audit on ./mod
+# فحص سلامة جميع ملفات التعريب والشكيم
 python tools/check_md_update.py
 
-# Compare against upstream Millennium Dawn workshop folder & export new keys
-python tools/check_md_update.py --md-dir "<path-to-steam-workshop-2777392649>" --export-diff
-```
-
-### 2. Clausewitz Arabic Shaping & BiDi Engine (`tools/arabic_tool.py`)
-Shapes logical Arabic into Presentation Forms-B, reverses visual order for Clausewitz's LTR renderer while preserving Latin/numeric runs and game tokens (`[ROOT.GetName]`, `$VAL$`, `£icon`, `§G...§!`), and pre-wraps long descriptions top-to-bottom.
-
-```bash
+# تجربة تشكيل وتغليف أي نص عربي لمحرك Clausewitz
 pip install -r requirements.txt
-
-# Preview Clausewitz-ready visual output for any Arabic string
 python tools/arabic_tool.py test "الاستقرار الوطني +10% §G[ROOT.GetName]§!"
 ```
 
 ---
 
-## 📁 Repository Structure
+## 📁 هيكل المستودع
 
 ```text
 millennium-dawn-arabic/
 ├── mod/
-│   ├── descriptor.mod          # Official v1.19.2 mod metadata (Steam ID 3818475655)
-│   ├── thumbnail.png           # Official Steam Workshop artwork
-│   ├── interface/              # Arabic UI alignment & font definitions (.gui / .gfx)
-│   └── localisation/           # 475 UTF-8-BOM YAML localization files (SHA-256 synced with Steam)
+│   ├── descriptor.mod          # بيانات المود الرسمية للإصدار v1.19.2 (Steam ID: 3818475655)
+│   ├── thumbnail.png           # صورة الغلاف الرسمية
+│   ├── interface/              # ملفات محاذاة الواجهة وتعريفات الخطوط العربية (.gui / .gfx)
+│   └── localisation/           # جميع ملفات التعريب الـ 475 (مطابقة SHA-256 لنسخة ستيم)
 ├── tools/
-│   ├── check_md_update.py      # Automated localization QA, checksum safety & upstream MD diff tool
-│   └── arabic_tool.py          # Arabic glyph shaping, BiDi reversal & smart line-wrapping engine
-├── requirements.txt            # Python dependencies (arabic-reshaper)
-├── README.md                   # English documentation
-├── README.ar.md                # Arabic documentation
-└── LICENSE                     # MIT License
+│   ├── check_md_update.py      # أداة الفحص الآلي، سلامة الشكيم، ورصد تحديثات المود الأصلي
+│   └── arabic_tool.py          # محرك تشكيل الحروف العربية وعكس BiDi وتغليف الفقرات
+├── requirements.txt            # اعتماديات بايثون (arabic-reshaper)
+├── README.md                   # التوثيق الرئيسي بالعربية
+├── README.en.md                # التوثيق الكامل بالإنجليزية (English Documentation)
+└── LICENSE                     # رخصة MIT
 ```
 
 ---
 
-## 🤝 Credits & Contributing
+## 🤝 الحقوق والمساهمة
 
-- **Lead Maintainer & Developer:** **Marwan (`senpaiksa22`)** — [All Links](https://linktr.ee/senpai_ksa22)
-- **Foundational Credit:** Originally built upon the early discontinued Arabic translation base by **Hibiki**, then completely rebuilt, expanded to 100% coverage, engineered for BiDi/line-wrapping, and updated for HOI4 `1.19.*` & Millennium Dawn `v2.0.3`.
-- Pull requests, translation refinements, and bug reports are always welcome via **GitHub Issues** & **Pull Requests**!
+- **التعريب والتطوير والصيانة:** **مروان (`senpaiksa22`)** — [جميع الروابط](https://linktr.ee/senpai_ksa22)
+- **شكر وتقدير:** بُني المشروع في بدايته على النسخة الأولية غير المكتملة للأخ **هيبيكي (Hibiki)**، ثم أُعيد بناؤه وإكماله بنسبة 100% وتطوير أدوات التشكيل والفحص الآلي للتوافق مع أحدث إصدارات اللعبة والمود.
+- نرحّب بأي مساهمات أو اقتراحات تحسين أو بلاغات أخطاء عبر **Issues** و **Pull Requests**!
 
 ---
 
-## 📄 License
+## 📄 الترخيص
 
-The localization tooling and custom localization work in this repository are released under the **[MIT License](LICENSE)**.  
-*Hearts of Iron IV* is a trademark of Paradox Interactive AB; *Millennium Dawn* belongs to its respective mod team.
+أدوات التعريب وملفات الترجمة المخصصة في هذا المستودع متاحة بموجب رخصة **[MIT License](LICENSE)**.  
+*Hearts of Iron IV* علامة تجارية لشركة Paradox Interactive AB، ومود *Millennium Dawn* يعود لفريقه المطور.
